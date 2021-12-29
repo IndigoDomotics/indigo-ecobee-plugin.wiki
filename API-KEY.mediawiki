@@ -1,0 +1,1 @@
+https://github.com/IndigoDomotics/indigo-ecobee-plugin.wiki.git
